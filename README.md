@@ -51,6 +51,11 @@ Special purpose configurations:
 * `esm`: Use for libraries where ESM is the target
 
 
+## Rules
+
+* `bpmn-io/spec-spacing` (enabled as an error in `mocha`, fixable): Two empty lines between mocha blocks (`describe`, `it`, hooks), one empty line between sibling hooks and one empty line at the start and the end of every `describe` body
+
+
 ## License
 
 MIT
