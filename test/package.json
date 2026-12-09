@@ -8,7 +8,8 @@
     "test:browser": "eslint browser --config browser/eslint.config.js --report-unused-disable-directives",
     "test:custom": "eslint custom --config custom/eslint.config.js --report-unused-disable-directives",
     "test:jsx": "eslint jsx --config jsx/eslint.config.js --report-unused-disable-directives",
-    "test:mocha": "eslint mocha --config mocha/eslint.config.js --report-unused-disable-directives",
+    "test:mocha": "eslint mocha --config mocha/eslint.config.js --report-unused-disable-directives --max-warnings 0",
+    "test:rules": "node rules/spec-spacing.js",
     "test:node": "eslint node --config node/eslint.config.js --report-unused-disable-directives",
     "test:recommended": "eslint recommended --config recommended/eslint.config.js --report-unused-disable-directives",
     "test:esm": "eslint esm --config esm/eslint.config.js --report-unused-disable-directives"
