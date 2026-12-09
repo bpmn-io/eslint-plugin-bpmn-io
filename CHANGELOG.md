@@ -6,6 +6,12 @@ All notable changes to [eslint-plugin-bpmn-io](https://github.com/bpmn-io/eslint
 
 ___Note:__ Yet to be released changes appear here._
 
+* `FEAT`: disallow `try-finally` in `it` blocks in `mocha` config, use test hooks instead
+
+### Breaking Changes
+
+* The `mocha` config now reports `try-finally` inside `it` blocks as an error; move cleanup to test hooks (`after`, `afterEach`).
+
 ## 2.4.0
 
 * `DEPS`: update to `globals@17.12.0`
