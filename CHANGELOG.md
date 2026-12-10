@@ -6,6 +6,10 @@ All notable changes to [eslint-plugin-bpmn-io](https://github.com/bpmn-io/eslint
 
 ___Note:__ Yet to be released changes appear here._
 
+## 2.5.0
+
+* `FEAT`: add `spec-spacing` rule ([#33](https://github.com/bpmn-io/eslint-plugin-bpmn-io/pull/33))
+
 ## 2.4.0
 
 * `DEPS`: update to `globals@17.12.0`
